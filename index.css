@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+#toggle-btn{
+background-color: white;
+margin-left: 70px;
+  transition: background-color 0.5s ease;}
+  
+header {
+  display: flex;
+  position:fixed;;
+
+  align-items: center;
+  padding: 15px 40px;
+  flex-wrap: wrap;
+  background-color: #fff;
+}
+
+header img {
+  height: 2.6rem;
+}
+
+header section a {
+  text-decoration: none;
+  margin-bottom:1.3px;
+  margin: 0 15px;
+  color: black;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+header section a:hover {
+  color: #0ff44c;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+main img {
+  width: 90%;
+  max-width: 100rem;
+  height: auto;
+}
+
+div {
+  text-align: center;
+  margin-top: 30px;
+  padding: 0 20px;
+}
+
+div h1 {
+  font-size: 2rem;
+  color: #222;
+}
+
+div h2 {
+  font-size: 1.1rem;
+  color: #444;
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+div button {
+  margin-top: 25px;
+  padding: 12px 35px;
+  background-color: #387ed1;
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+
+div button:hover {
+  background-color: #2f6db3;
+}
+.ok{
+    color: yellow;
+}
+#in{
+    color: white;
+    font-size: large;
+}
+#enquire{
+    margin-top: 50px;
+    margin-right : 170px; 
+    font-size: medium;
+    border-radius: 8px;
+    height: fit-content;
+    padding: 4px;
+     background-color:  rgb(172, 151, 239);
+}
+div button{
+    color: white;
+    background-color:  rgb(180, 161, 241);
+  
+}
+#officeaddress {
+    background-color: rgb(223, 218, 218);
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding-left: 20px;
+}
+#box{  background-color:  rgb(148, 147, 153);
+    border-radius: 2%;margin-right: 4px;
+;
+
+}
+
+
+
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header section:nth-child(2) {
+    margin-top: 10px;
+  }
+
+  header section a {
+    display: inline-block;
+    margin: 10px;
+  }
+
+  div h1 {
+    font-size: 1.7rem;
+  }
+
+  div h2 {
+    font-size: 1rem;
+  }
+}
+
+
+@media (max-width: 480px) {
+  header {
+    padding: 10px 20px;
+  }
+
+  header section a {
+    display: block;
+    margin: 8px 0;
+    font-size: 0.95rem;
+  }
+
+  main img {
+    width: 100%;
+  }
+
+  div h1 {
+    font-size: 1.5rem;
+  }
+
+  div h2 {
+    font-size: 0.95rem;
+  }
+
+  div button {
+    width: 80%;
+    font-size: 0.95rem;
+  }
+}
